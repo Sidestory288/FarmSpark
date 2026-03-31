@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.farm.mapper.ProductMapper">
+
+    <select id="queryProductOfFarm" resultType="com.farm.entity.Product" parameterType="java.lang.Long">
+        SELECT
+            v.`id`, v.`farm_id`, v.`title`, v.`sub_title`, v.`rules`, v.`price`,
+            v.`market_price`, v.`type`, sv.`stock` , sv.begin_time , sv.end_time
+        FROM tb_product v
+        LEFT JOIN  tb_seckill_product sv ON v.id = sv.product_id
+        WHERE v.farm_id = #{farmId} AND v.status = 1
+    </select>
+</mapper>
