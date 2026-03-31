@@ -14,8 +14,8 @@ import java.time.Duration;
 public class AiConfig {
 
     private static final String BASE_URL= "https://api.deepseek.com/v1";
-    private static final String API_KEY = "sk-853705e451134d62ab6d61fa9a523b0f";
-//    private static final String API_KEY = "sk-0dfe2600646846cca50ce5ebfc0383d9";
+    private static final String API_KEY = "";
+//    private static final String API_KEY = "";
     private static final String MODEL_NAME = "deepseek-chat";
 
     @Bean

@@ -10,7 +10,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class AgricultureSearchTool {
 
-    private static final String TAVILY_API_KEY = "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";
+    private static final String TAVILY_API_KEY = "";
     private static final String TAVILY_API_URL = "https://api.tavily.com/search";
 
     @Tool("当用户询问未知的农产品科普知识、最新菜谱做法时，调用此联网工具获取全网最新信息，" +
